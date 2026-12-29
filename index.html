@@ -346,6 +346,9 @@ html{scroll-behavior:smooth}
 #directions .atlas small{background:#071929}
 @media(max-width:500px){#directions .zoom{gap:5px;padding:8px;justify-content:center}#directions .zoom button{padding:7px;min-width:37px;font-size:13px}}
 @media(max-width:440px){.topbar .logo{font-size:clamp(16px,4.7vw,20px);gap:3px;white-space:nowrap}.topbar .logo i{width:26px;height:22px}}
+.business-contacts {display:flex;flex-wrap:wrap;gap:12px 40px;margin-bottom:24px}
+.business-contacts a {display:inline-block;font-weight:700;padding:8px 0;white-space:nowrap}
+@media(max-width:600px){.business-contacts {display:grid;gap:6px}.business-contacts a {display:block;width:fit-content}}
 </style></head>
 <body id="top"><header class="topbar"><a href="#top" class="logo"><i></i>КамчатПуть <b>41</b></a>
 <nav><a href="#services">Услуги</a><a href="#fleet">Автопарк</a><a href="#directions">Карта</a></nav>
@@ -394,6 +397,10 @@ html{scroll-behavior:smooth}
 
 </main>
 <section class="operator wrap" aria-label="Исполнитель">
+<div class="business-contacts" aria-label="Контакты">
+  <div>Электронная почта <a href="mailto:alvador@mail.ru">alvador@mail.ru</a></div>
+  <div>Бухгалтерия <a href="tel:+79246951366">8 924 695-13-66</a></div>
+</div>
 <strong>ИП Любчий Андрей Викторович</strong>
 <p>ОГРНИП 321410000005662 · Зарегистрирован 20 апреля 2021 года. Регистрирующий орган — Управление ФНС России по Камчатскому краю.</p>
 
