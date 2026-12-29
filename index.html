@@ -349,9 +349,19 @@ html{scroll-behavior:smooth}
 .business-contacts {display:flex;flex-wrap:wrap;gap:12px 40px;margin-bottom:24px}
 .business-contacts a {display:inline-block;font-weight:700;padding:8px 0;white-space:nowrap}
 @media(max-width:600px){.business-contacts {display:grid;gap:6px}.business-contacts a {display:block;width:fit-content}}
+.topbar .contact-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:1px solid #ffab73;border-radius:9px;color:#fff;font-size:15px;font-weight:700;background:#0a233be6}
+.topbar .contact-link:hover,.topbar .contact-link:focus-visible{background:#ff9856;color:#081a2b}
+#contacts{scroll-margin-top:24px}
+@media(max-width:760px){
+.topbar{display:grid;grid-template-columns:1fr auto;row-gap:8px;padding:13px 0}
+.topbar .contact-link{grid-row:2;grid-column:2;justify-self:end;font-size:14px}
+.topbar #mast-phone{grid-row:1;grid-column:2}
+.caption{padding-top:145px}
+}
 </style></head>
 <body id="top"><header class="topbar"><a href="#top" class="logo"><i></i>КамчатПуть <b>41</b></a>
 <nav><a href="#services">Услуги</a><a href="#fleet">Автопарк</a><a href="#directions">Карта</a></nav>
+<a class="contact-link" href="#contacts">Контакты</a>
 <a id="mast-phone" href="tel:+79622828000">8 962 282-80-00</a></header>
 <main><section class="night">
 <div class="world" aria-hidden="true"><div class="pass"></div><div class="beam"></div>
@@ -397,7 +407,7 @@ html{scroll-behavior:smooth}
 
 </main>
 <section class="operator wrap" aria-label="Исполнитель">
-<div class="business-contacts" aria-label="Контакты">
+<div id="contacts" class="business-contacts" aria-label="Контакты">
   <div>Электронная почта <a href="mailto:alvador@mail.ru">alvador@mail.ru</a></div>
   <div>Бухгалтерия <a href="tel:+79246951366">8 924 695-13-66</a></div>
 </div>
