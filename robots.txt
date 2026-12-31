@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://kamchatput41.ru/sitemap.xml
